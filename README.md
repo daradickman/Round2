@@ -6,4 +6,4 @@ Emergency Meeting Review
 Crew status: 
 - Navigation: Rebecca
 - Cafeteria:
-- Reactor:
+- Reactor: we are definitely going to crash
