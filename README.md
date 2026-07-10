@@ -4,6 +4,6 @@ Emergency Meeting Review
 # AmongIT
 
 Crew status: 
-- Navigation:
+- Navigation: Rebecca
 - Cafeteria:
 - Reactor:
